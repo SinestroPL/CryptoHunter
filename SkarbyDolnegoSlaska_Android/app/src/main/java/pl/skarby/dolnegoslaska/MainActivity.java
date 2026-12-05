@@ -148,6 +148,73 @@ public class MainActivity extends Activity {
             "Zwiedzanie wyznaczonymi trasami turystycznymi po zakupie biletu.",
             "Podziemne chodniki zwiedzaj wyłącznie w ramach trasy zorganizowanej.",
             "https://twierdza.klodzko.pl/","Twierdza Kłodzko, Kłodzko, Polska"));
+
+        entries.add(new Entry("tajemnic","Muzeum Tajemnic i Eksploracji","Kamienna Góra","Legendy","MUZEUM / WERYFIKACJA HIPOTEZ",
+            "Ekspozycja poświęcona eksploracji, odkryciom, dokumentom i polskim hipotezom skarbowym.",
+            "Muzeum prezentuje efekty współczesnych badań i eksploracji, sprzęt, dokumentację oraz opowieści o głośnych poszukiwaniach. To dobre miejsce, by uczyć się odróżniania znalezisk potwierdzonych od teorii, które wymagają dalszej weryfikacji.",
+            "Muzeum Tajemnic i Eksploracji, ul. Lubawska 4, Kamienna Góra. Sprawdź rezerwację i godziny przed wizytą.",
+            "Zwiedzanie odbywa się w udostępnionej przestrzeni muzealnej; ekspozycja nie daje prawa do eksploracji terenów opisanych w opowieściach.",
+            "https://dolnyslask.travel/obiekt/museo-dei-misteri-e-delle-esplorazioni","Muzeum Tajemnic i Eksploracji, Lubawska 4, Kamienna Góra, Polska"));
+        entries.add(new Entry("grodno","Zamek Grodno","Zagórze Śląskie","Zamki","ZABYTEK HISTORYCZNY",
+            "Średniowieczna warownia nad Jeziorem Bystrzyckim, z wieżą i ekspozycjami historycznymi.",
+            "Zamek Grodno rozwijał się przez kolejne stulecia i zachował czytelny układ obronny. Jak wiele dolnośląskich zamków, obrósł opowieściami o duchach, tajnych przejściach i ukrytych kosztownościach. Te motywy należy czytać jako folklor, jeśli nie towarzyszy im dokumentacja.",
+            "Zwiedzaj trasę udostępnioną przez zarządcę zamku; sprawdź godziny i zasady wejścia.",
+            "Nie wchodź do ruin, piwnic ani pomieszczeń zamkniętych dla zwiedzających.",
+            "https://dolnyslask.travel/atrakcje/la-route-europeenne-des-chateaux-et-des-palais","Zamek Grodno, Zagórze Śląskie, Polska"));
+        entries.add(new Entry("swiny","Zamek Świny","Świny / Bolków","Zamki","ZABYTEK + RUINY",
+            "Jedna z najstarszych warowni regionu, obecnie zachowana jako zespół ruin.",
+            "Zamek w Świnach ma długą historię i wielokrotnie zmieniał właścicieli oraz funkcje. Jego ruiny są ważnym elementem krajobrazu historycznego okolic Bolkowa. Opowieści o skarbach zamkowych wymagają osobnego potwierdzenia źródłowego.",
+            "Przed wyjazdem sprawdź aktualny status udostępnienia i zasady zwiedzania.",
+            "Ruiny mogą mieć niestabilne fragmenty. Nie wspinaj się po murach i nie wchodź do stref wyłączonych.",
+            "https://dolnyslask.travel/atrakcje/la-route-europeenne-des-chateaux-et-des-palais","Zamek Świny, Świny, Polska"));
+        entries.add(new Entry("kamieniec","Pałac w Kamieńcu Ząbkowickim","Kamieniec Ząbkowicki","Zamki","ZABYTEK HISTORYCZNY",
+            "Monumentalna neogotycka rezydencja Marianny Orańskiej z rozległymi tarasami.",
+            "Pałac powstał w XIX wieku jako reprezentacyjna rezydencja. Jego dzieje łączą historię arystokracji, architektury, zmian własnościowych i powojennych losów zabytku. To przykład dziedzictwa, które warto poznawać na podstawie dokumentów i historii konserwacji, a nie legend o rzekomych skrytkach.",
+            "Zwiedzanie pałacu i otoczenia według aktualnej oferty zarządcy.",
+            "Nie wchodź do pomieszczeń remontowanych lub zamkniętych i respektuj oznakowanie parku.",
+            "https://dolnyslask.travel/atrakcje/la-route-europeenne-des-chateaux-et-des-palais","Pałac Marianny Orańskiej, Kamieniec Ząbkowicki, Polska"));
+        entries.add(new Entry("olesnica","Zamek Książąt Oleśnickich","Oleśnica","Zamki","ZABYTEK HISTORYCZNY",
+            "Zespół zamkowy z reliktami gotyckiej warowni i renesansową przebudową.",
+            "Zamek dokumentuje wielowarstwową historię księstwa oleśnickiego. W jego architekturze można prześledzić przemiany od średniowiecznej siedziby obronnej do rezydencji. W aplikacji będą tu dodawane osobne noty o władcach, przebudowach i źródłach.",
+            "Sprawdź ofertę zwiedzania i dostępność wieży oraz komnat przed przyjazdem.",
+            "Poruszaj się po trasach udostępnionych przez zarządcę.",
+            "https://dolnyslask.travel/atrakcje/la-route-europeenne-des-chateaux-et-des-palais","Zamek Książąt Oleśnickich, Zamkowa 4, Oleśnica, Polska"));
+        entries.add(new Entry("zabkowice","Zamek w Ząbkowicach Śląskich","Ząbkowice Śląskie","Zamki","ZABYTEK / PRACE REWITALIZACYJNE",
+            "Ruiny renesansowego zamku z historią księstwa ziębickiego.",
+            "Zamek jest ważnym świadectwem historii miasta i regionu. Stan udostępnienia może się zmieniać wraz z pracami zabezpieczającymi i rewitalizacyjnymi, dlatego przed wizytą trzeba sprawdzić aktualny komunikat miasta lub zarządcy.",
+            "Zwiedzanie wyłącznie w terminach i zakresie ogłoszonym przez zarządcę.",
+            "Nie wchodź na teren budowy ani do niezabezpieczonych ruin.",
+            "https://dolnyslask.travel/atrakcje/la-route-europeenne-des-chateaux-et-des-palais","Zamek w Ząbkowicach Śląskich, Ząbkowice Śląskie, Polska"));
+        entries.add(new Entry("stara-kopalnia","Stara Kopalnia","Wałbrzych","Podziemia","MUZEUM TECHNIKI I DZIEDZICTWA",
+            "Centrum nauki i sztuki na terenie dawnej kopalni węgla kamiennego.",
+            "Kompleks pozwala poznać przemysłową historię Wałbrzycha, pracę górników i technikę wydobycia. To inny rodzaj podziemnego dziedzictwa niż Riese: udokumentowana historia przemysłu, którą można poznać na oficjalnej trasie.",
+            "Stara Kopalnia, ul. Wysockiego 29, Wałbrzych. Sprawdź dostępne trasy i godziny.",
+            "Zwiedzaj wyłącznie z przewodnikiem i zgodnie z regulaminem obiektu.",
+            "https://starakopalnia.pl/","Stara Kopalnia, Piotra Wysockiego 29, Wałbrzych, Polska"));
+        entries.add(new Entry("archeologia-wro","Muzeum Archeologiczne we Wrocławiu","Wrocław","Skarby","MUZEUM / KONTEKST ARCHEOLOGICZNY",
+            "Zbiory archeologiczne pokazujące pradzieje i średniowieczne dzieje Śląska.",
+            "Muzeum w dawnym Arsenale Miejskim jest dobrym punktem startowym do poznania archeologii regionu. Kontekst muzealny pomaga zrozumieć, jak datuje się zabytki, dokumentuje stanowiska i dlaczego znaleziska powinny trafiać do instytucji naukowych.",
+            "Arsenał Miejski, ul. Cieszyńskiego 9, Wrocław. Sprawdź bieżący program wystaw.",
+            "Nie kopiuj lokalizacji stanowisk archeologicznych w celu samodzielnych wykopów. Znaleziska zgłaszaj właściwym służbom konserwatorskim.",
+            "https://muzeum.miejskie.wroclaw.pl/","Muzeum Archeologiczne, Cieszyńskiego 9, Wrocław, Polska"));
+        entries.add(new Entry("zajezdnia","Centrum Historii Zajezdnia","Wrocław","II wojna","MUZEUM / HISTORIA XX WIEKU",
+            "Wystawa o powojennej historii Wrocławia i Dolnego Śląska, oparta na dokumentach i relacjach.",
+            "Historia regionu po 1945 roku jest kluczowa dla zrozumienia powojennych migracji, zmian granic, przesiedleń i losów mienia. Centrum gromadzi świadectwa, fotografie i dokumenty, które pomagają oddzielać fakty od powojennych pogłosek o depozytach.",
+            "Centrum Historii Zajezdnia, ul. Grabiszyńska 184, Wrocław.",
+            "Szanuj zasady muzeum i pamięć osób, których dotyczą prezentowane historie.",
+            "https://zajezdnia.org/","Centrum Historii Zajezdnia, Grabiszyńska 184, Wrocław, Polska"));
+        entries.add(new Entry("twierdza-klodzko","Twierdza Kłodzko i podziemne chodniki","Kłodzko","Podziemia","ZABYTEK / OFICJALNA TRASA",
+            "Rozbudowany system fortyfikacji z podziemnymi chodnikami kontrminerskimi.",
+            "Twierdza jest jednym z najważniejszych przykładów nowożytnej architektury obronnej w regionie. Udostępnione trasy pokazują, jak projektowano obronę bastionową i podziemne korytarze. Nie należy utożsamiać tych historycznych chodników z legendami o skarbach.",
+            "Zwiedzaj wyłącznie trasę turystyczną i sprawdź warianty biletów.",
+            "Podziemne korytarze mogą być ciasne i nierówne; stosuj się do instrukcji przewodnika.",
+            "https://twierdza.klodzko.pl/","Twierdza Kłodzko, Kłodzko, Polska"));
+        entries.add(new Entry("muzeum-miedzi","Muzeum Miedzi w Legnicy","Legnica","Skarby","MUZEUM / HISTORIA REGIONU",
+            "Muzeum prezentujące historię Legnicy i regionu, w tym dziedzictwo materialne Śląska.",
+            "Zbiory muzealne pozwalają poznawać historię miasta, rzemiosło, numizmatykę i zabytki regionu. W kolejnych wersjach baza będzie uzupełniana o konkretne obiekty i katalogi muzealne wraz z ich proweniencją.",
+            "Sprawdź aktualne wystawy i godziny otwarcia na stronie muzeum.",
+            "Eksponaty oglądaj zgodnie z zasadami instytucji; nie traktuj muzealnych opisów jako instrukcji poszukiwań.",
+            "https:// muzeum-miedzi.art.pl/","Muzeum Miedzi, Legnica, Polska"));
     }
 
     private int dp(float v) { return (int)(v * getResources().getDisplayMetrics().density); }
